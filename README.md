@@ -2,14 +2,6 @@
 
 Práctica de Minería de Textos . Este sistema clasifica párrafos y páginas web en Esperanto en tres clases cercanas: `correo_electronico`, `mensajeria_instantanea` y `redes_sociales`.
 
-**Equipo:** _completar_
-
-## Ejecutar
-
-1. Abrir https://colab.research.google.com/ → Archivo → Subir cuaderno → `Comunicacion_Digital_Completo.ipynb`.
-2. Entorno de ejecución → Ejecutar todo. No necesita GPU ni ficheros adicionales; tarda menos de 1 minuto.
-
-El cuaderno es autocontenido. Integra el código de generación del dataset, una copia fijada de los textos y de las páginas de prueba, de modo que funciona aunque fallen Wikipedia o las webs.
 
 Parámetros, en la celda de preparación:
 
