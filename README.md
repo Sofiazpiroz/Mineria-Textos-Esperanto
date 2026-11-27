@@ -1,6 +1,6 @@
 # Clasificación de textos en Esperanto: comunicación digital
 
-Proyecto de **Minería de Textos · 4 INF-A · Curso 2026/2027**.
+Proyecto de **Minería de Textos · 5 ADE-INF · Curso 2026/2027**.
 
 **Autoras:** Sofia Azpiroz, Paloma Belenguer y Gabriela Fernández.
 
