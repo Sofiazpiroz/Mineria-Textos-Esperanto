@@ -6,7 +6,6 @@ Proyecto de **Minería de Textos · 5 ADE-INF · Curso 2026/2027**.
 
 Desarrollamos un sistema que clasifica párrafos en Esperanto sobre tres temas próximos: **correo electrónico, mensajería instantánea y redes sociales**. El proyecto recorre el proceso completo: recopilación de textos, procesamiento lingüístico mediante reglas propias, entrenamiento y evaluación de clasificadores y aplicación a páginas web reales.
 
-El código, los datos de respaldo y los resultados se encuentran en el [notebook del proyecto](<Comunicacion_Digital_Completo(1).ipynb>).
 
 ## Categorías y datos
 
