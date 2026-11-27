@@ -1,6 +1,6 @@
 # Clasificación de textos en Esperanto: comunicación digital
 
-Práctica de Minería de Textos (4 INF-A, 2026/2027). Este sistema clasifica párrafos y páginas web en Esperanto en tres clases cercanas: `correo_electronico`, `mensajeria_instantanea` y `redes_sociales`.
+Práctica de Minería de Textos . Este sistema clasifica párrafos y páginas web en Esperanto en tres clases cercanas: `correo_electronico`, `mensajeria_instantanea` y `redes_sociales`.
 
 **Equipo:** _completar_
 
