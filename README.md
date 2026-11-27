@@ -179,8 +179,7 @@ Posibles mejoras son ampliar el corpus, revisar las etiquetas párrafo a párraf
 - [Libera Folio](https://www.liberafolio.org/): tres artículos de prueba; sus condiciones de reproducción se enlazan en [Pri Libera Folio](https://www.liberafolio.org/pri-libera-folio/).
 - [Guía de Esperanto de la asignatura](https://jparisu.github.io/nlp-esperantilo/es/guide/esperanto/): referencia lingüística del proyecto.
 
-Las condiciones de los textos de terceros se mantienen separadas de las del código. Este README no establece una licencia de software para el proyecto.
 
 ## Uso de IA
 
-Se han utilizado herramientas de IA como apoyo en la programación y la revisión, según se declara en el notebook. El proyecto incluye las decisiones metodológicas, el código y los resultados para facilitar su revisión y explicación.
+Se han utilizado herramientas de IA como apoyo en la programación y la revisión, según se declara en el notebook. El proyecto incluye las decisiones metodológicas, el código y los resultados 
